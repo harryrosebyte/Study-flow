@@ -62,3 +62,41 @@ else:
     print(f"Total hours per day: {total_hours}")
     print(f"Total study days: {total_days}")
     print(f"Weekly study hours: {weekly_study_hours}")
+
+# ==========================================
+#           STUDY GOAL TRACKER
+# ==========================================
+
+# Input section
+study_time = int(input("Enter your daily study hours: "))
+number_of_days = int(input("Enter the number of study days: "))
+target_hours = int(input("Enter your targeted weekly hours: "))
+
+# Validation section
+if study_time <= 0:
+    print("Invalid study time. Enter a value greater than 0.")
+elif number_of_days < 1 or number_of_days > 7:
+    print("Invalid number of study days. Enter between 1 and 7.")
+elif target_hours <= 0:
+    print("Invalid target hours. Enter a value greater than 0.")
+
+else:
+    # Calculation section
+    actual_hours = study_time * number_of_days
+    # Output section
+    print("\n========== Weekly Study Summary ==========")
+    print(f"Daily study hours: {study_time}")
+    print(f"Number of study days: {number_of_days}")
+    print(f"Total weekly study hours: {actual_hours}")
+    print(f"Target weekly study hours: {target_hours}")
+
+    # Goal comparison section
+    if actual_hours == target_hours:
+        print("Congratulations! Study goal achieved.")
+
+    elif actual_hours > target_hours:
+        print("Great! You exceeded your study goal.")
+
+    else:
+        remaining_hours = target_hours - actual_hours
+        print(f"Remaining hours: {remaining_hours}")
