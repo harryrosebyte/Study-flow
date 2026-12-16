@@ -4,28 +4,28 @@
 
 I'm building this project step by step while learning Python, focusing on practical coding, problem-solving, and developing real-world applications.
 
-## Current Features
+# Current Features
 
-### 1. Student Information
+# 1. Student Information
 - Enter student details.
 - Store academic information.
 - Calculate average marks.
 - Calculate remaining college fees.
 
-### 2. Weekly Study Time Tracker
+# 2. Weekly Study Time Tracker
 - Enter daily study hours.
 - Enter the number of study days.
 - Calculate total weekly study hours.
 - Basic input validation.
 
-## 🛠️ Technologies Used
+# 🛠️ Technologies Used
 
 - Python
 - Git
 - GitHub
 - IntelliJ IDEA
 
-##  How to Run
+#  How to Run
 
 1. Clone this repository:
 
@@ -41,7 +41,7 @@ I'm building this project step by step while learning Python, focusing on practi
    python main.py
    ```
 
-## 🗺️ Future Development
+# 🗺️ Future Development
 
 Planned features:
 
@@ -53,13 +53,13 @@ Planned features:
 - [ ] User Interface
 - [ ] Android and iOS support
 
-##  Project Goal
+#  Project Goal
 
 My goal is to transform StudyFlow into a useful student productivity application that can eventually run on Android and iOS.
 
 I'm developing it feature by feature as I learn new programming concepts.
 
-##  Development Journey
+#  Development Journey
 
 This repository documents my journey of learning Python through practical development.
 
